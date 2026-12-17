@@ -26,12 +26,6 @@ Set up the D2C Insider AI Bootcamp on this computer.
 Read README.md and examples/little-lab/CLAUDE.md, then tell me in five lines what this repo is for and what a finished CLAUDE.md looks like.
 ```
 
-**Fill your brand folder**
-
-```
-Open brand-brain/README.md and tell me which file to fill first.
-```
-
 **If it breaks**
 
 ```
@@ -82,19 +76,19 @@ Delete the folder my-work/practice/
 
 ## [Catch-up kit](catch-up.md)
 
-**Situation 2: the app works, but `brand-brain/` is empty**
+**Situation 2: the Claude app works, but your `brand-brain/` folder is empty**
 
 ```
 Copy templates/brand-brain to brand-brain/ if it does not exist yet. Then build a first draft of my brand-brain from my website: https://your-brand.com. Read the home page, the about page and my top three product pages. Fill positioning.md, products.csv and competitors.md with what you find. Mark every line you guessed with [CONFIRM]. Then ask me five questions, one at a time, to fix the most important guesses.
 ```
 
-**Situation 2: the app works, but `brand-brain/` is empty**
+**Situation 2: the Claude app works, but your `brand-brain/` folder is empty**
 
 ```
 Save everything below into brand-brain/reviews.md exactly as written. Do not tidy or summarise it.
 ```
 
-**Situation 2: the app works, but `brand-brain/` is empty**
+**Situation 2: the Claude app works, but your `brand-brain/` folder is empty**
 
 ```
 Save each of the pieces below as its own file in brand-brain/voice-dna/. Do not edit a word.
@@ -109,6 +103,12 @@ Copy examples/little-lab/brand-brain to brand-brain/, keeping every file.
 ---
 
 ## [01 Brand Strategist](session-01-brand-strategist.md)
+
+**Start the session**
+
+```
+/brand-brain
+```
 
 **Check it worked**
 
@@ -198,16 +198,6 @@ Use the performance-marketer agent with FULL_RUN=yes
 /pdp-writer
 ```
 
-**Read the gap analysis before the rewrite**
-
-```
-The page leads with: ...
-Customers actually care about: ... (with a count)
-Competitors emphasise, and we do not: ...
-Unanswered here, but asked constantly in support: ...
-Biggest conversion blocker, best guess: ...
-```
-
 **Rewrite the marketplace listings**
 
 ```
@@ -249,15 +239,13 @@ Using my latest customer voice report and the retention templates you just wrote
 **Schedule it**
 
 ```
-Run the growth-analyst skill for this brand. Regenerate the brief, the numbers file and the dashboard for the last 7 days.
-
-Then reply with three things only: the headline sentence, the one alarm in a single line, and the path to the dashboard. Nothing else. The full read lives in the file.
+Create a scheduled task that runs every Monday at 9:00 AM on this computer, in this folder. Each time it runs, it should run the growth-analyst skill for my brand, rebuild the brief, the numbers file and the dashboard for the last 7 days, and then reply with three things only: the headline, the one alarm in one line, and the path to the dashboard. When it is set up, tell me where I can see it and how to run it once now to test it.
 ```
 
 **Save what you set up (at home)**
 
 ```
-Write my-work/growth-analyst/schedule-config.md describing what I just scheduled: the routine name, when it runs, what it produces, how to pause it for a holiday and how to change the time.
+Write my-work/growth-analyst/schedule-config.md describing what I just scheduled: the task name, when it runs, what it produces, how to pause it for a holiday and how to change the time.
 ```
 
 ---

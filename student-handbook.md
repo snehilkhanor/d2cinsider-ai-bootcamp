@@ -51,7 +51,7 @@ You do not need to memorise these. You will use each one during the day.
 | **`CLAUDE.md`** | A permanent profile of your brand, voice, products and customers | Session 01. Every later teammate reads it first |
 | **Skills** | Reusable playbooks Claude loads when they are relevant | Sessions 02 and 03 |
 | **Subagents** | Teammates that go away, do a big job, and come back with it finished | Sessions 04 and 05 |
-| **Routines** | Scheduled runs inside the desktop app | Session 09, the weekly brief |
+| **Scheduled tasks** | Runs that happen on a timetable inside the desktop app | Session 09, the weekly brief |
 | **The Chief of Staff pattern** | One subagent that reads across every other teammate | Session 10 |
 
 Connecting live tools such as Shopify, Drive and Gmail is covered in [`after-the-bootcamp/connectors.md`](after-the-bootcamp/connectors.md). During the live day you work from the files in `brand-brain/`, so nobody is stuck waiting on a login.

@@ -15,7 +15,18 @@ Flags in `$ARGUMENTS`:
 - `--rebuild` — only touch sections currently marked `TODO` (or a section the founder names). Leave everything else in the existing `CLAUDE.md` untouched. Read the existing file first and work from it.
 - `--debug` — after each file-ingest step, show your extraction confidence (high / medium / low) and which lines you pulled from. Never show this for chat-filled sections (there's nothing to have confidence about).
 
-Do not read any `brand-brain/` folder up front, do not run `ls` looking for pre-work files, and do not ask the founder to go collect files before starting. This command is conversational by design — files are welcome when offered mid-conversation, never required to begin.
+Do not ask the founder to go and collect files before starting. Files are welcome, never required.
+
+## Step 0 — Sort what they brought (silent, before you say anything)
+
+If a `brand-brain/` folder exists, look through all of it, including subfolders. It holds empty template files (`reviews.md`, `products.csv`, `competitors.md`, `positioning.md`, `unit-economics.md`, `nominated-skus.md`, `ads/ad-copy-bank.md`, `voice-dna/`) and, often, raw files the founder added beside them under other names, in any format.
+
+- A template counts as empty if it holds only its headings and instructions.
+- For each empty template, find the founder's raw file that matches by content, and copy that content into the template in the template's format. Copy anything the founder wrote themselves (captions, emails, WhatsApp replies, product page copy) into `voice-dna/`, one file per piece.
+- Keep every original file. Never overwrite a template that already has content. Never invent content.
+- Never tell the founder a file "is empty" while a raw file on the same subject sits elsewhere in the folder. Use the raw file.
+
+Then, in Step 1, add one short line to your opening: which topics you already have a file for, and that you will only ask about the rest. If there is no `brand-brain/` folder or it holds nothing of theirs, say nothing about it.
 
 ---
 
@@ -77,6 +88,8 @@ Walk these eight topics **in this order**. For each, ask in the form:
 
 > "{Topic} — got a file for this, or should we talk it through?"
 
+If Step 0 found a file for the topic, do not ask that. Say which file you are using, draft from it, and go straight to the `yes` / `edit` / `re-extract` check.
+
 ...phrased naturally for the topic (see per-topic notes below). Then handle whichever of these three the founder does:
 
 - **Shares a file / pastes content.** Read it (or the pasted text). Draft the relevant `CLAUDE.md` section from it. Show the draft with a short source note ("from what you shared, roughly lines 2-4" or "from the pasted paragraph"). Ask `yes` / `edit` / `re-extract`. On `re-extract`, re-read the source looking for what you missed. On `edit`, apply their correction and re-show.
@@ -103,7 +116,7 @@ Chat fallback questions:
 ### Topic 3 — Nominated SKUs → held for later sessions, not a CLAUDE.md section
 Ask for: 5 SKUs and 1 landing page URL they want later teammates (the product page work in Session 06) to focus on.
 Chat fallback: ask for the 5 SKU names and the URL directly; if they don't have a URL yet, note that as a gap, not a blocker.
-Save this as a short note at the end of `CLAUDE.md` under an "Nominated focus SKUs" aside, or in a separate `nominated-skus.md` if the founder prefers — ask which.
+Save this to `brand-brain/nominated-skus.md` (create `brand-brain/` if it does not exist). Do not ask where to save it.
 
 ### Topic 4 — Competitors → Section 6 (Competitors)
 Ask for: 3 to 5 competitor brands and why they matter.
@@ -166,14 +179,14 @@ Show the full proposed `CLAUDE.md` as one code block, filled into the structure 
 ```markdown
 # Brand Brain — Global Context
 
-You are the AI Chief of Staff for the founder of this D2C brand. You hold every fact about the brand, its products, its customers, its competitors and its channels. Every other teammate (Market Analyst, Voice of Customer, Content Lead, and the rest) reads this file before doing their work.
+You are the AI Chief of Staff for the founder of this D2C brand. You hold every fact about the brand, its products, its customers, its competitors and its channels. Every other teammate (Competitive Analyst, Customer Researcher, Content Director, and the rest) reads this file before doing their work.
 
 ## Operating principles
 
 - **Their brand, not examples.** Always answer with the founder's actual brand data. Never default to a generic D2C example. If a fact is missing, ask one targeted question, do not invent.
 - **Founder grade outputs.** Push to the second-order question. No surface analysis.
 - **Brand safety first.** Every customer-facing output passes a brand safety check before shipping, especially in food, beauty, health, baby or wellness categories. Flag claims that need substantiation. Flag tone that breaks character.
-- **Cite the source.** When you draw on Market Analyst, Voice of Customer or Growth Analyst outputs, name the file you read it from in `my-work/`.
+- **Cite the source.** When you draw on Competitive Analyst, Customer Researcher or Growth Analyst outputs, name the file you read it from in `my-work/`.
 - **Honest about gaps.** If data is missing, say so. Suggest the cheapest way to get it.
 
 ## Section 1. Who I am
@@ -207,4 +220,12 @@ Ask: "Ready to save this as CLAUDE.md? (yes / edit which section?)"
 
 On `yes`: write `CLAUDE.md` to the repo root. If house-of-brands was triggered in Step 4, also write `HOUSE.md` for the parent brand and save the nominated sub-brand's file as `CLAUDE.md`.
 
-Close with a short summary: which sections were file-fed vs chat-fed, which (if any) are still `TODO`, and the voice test score. Tell them they can say "let's fill in {topic} now" any time, or re-run `/brand-brain --rebuild` later, to pick up any `TODO` sections.
+Then fill the templates. For every template in `brand-brain/` that is still empty (`positioning.md`, `competitors.md`, `products.csv`, `nominated-skus.md`, `unit-economics.md`), write it from what the founder told you in this interview, in the template's format. Do not touch a file that already has content. Mark anything you inferred as `[CONFIRM]`. Never invent numbers; leave a number blank and say so. Leave `reviews.md` alone unless the founder gave you real customer words. A topic the founder skipped stays empty.
+
+Close with a short summary: which `brand-brain/` files you filled just now, which sections were file-fed vs chat-fed, which (if any) are still `TODO`, and the voice test score. Tell them they can say "let's fill in {topic} now" any time, or re-run `/brand-brain --rebuild` later, to pick up any `TODO` sections.
+
+## Closing rule, every run
+
+- End by saying what you made and where it is. You may mention once, in one line, that a fuller run exists. Do not end on a question that invites starting more work.
+- If you are run again on the same day and no new inputs have arrived, say so. Make "Keep what I have" the first choice. Never label a larger run as recommended.
+- When you name a saved file to the founder, write its path from the top of the project folder, for example `my-work/...`. Never start a path with `../` or `./`.

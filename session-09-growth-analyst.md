@@ -1,10 +1,14 @@
 # Session 09, Growth Analyst
 
 **Time:** 50 minutes, 4:50 to 5:40
-**Pace:** run the brief and open the dashboard in 15 minutes, the alarm and the estimates in 10, schedule and test the routine in 20, leave 5 spare
-**Primitive:** Routines, scheduled runs inside the desktop app
+**Pace:** run the brief and open the dashboard in 15 minutes, the alarm and the estimates in 10, schedule and test it in 20, leave 5 spare
+**Primitive:** Scheduled tasks, runs that happen on a timetable inside the desktop app
 **Teammate hired:** 09, Growth Analyst (`/growth-analyst`)
-**You walk out with:** your first weekly brief, a dashboard that opens on a double click, and a routine that produces it again every Monday without you asking
+**You walk out with:** your first weekly brief, a dashboard that opens with one click, and a scheduled task that produces it again every Monday without you asking
+
+---
+
+> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work or a bigger run, click **Skip** or reply **stop here**. Some questions come with buttons: pick the first option unless you have a reason not to.
 
 ---
 
@@ -23,7 +27,7 @@ Two things, and the second is the one that changes your week.
 
 **First, one alarm.** The brief surfaces the single number that needs your attention, not fifteen. If everything is flagged, nothing is. That constraint is what makes a weekly brief readable on a Monday morning rather than another dashboard you stop opening.
 
-**Second, Routines.** Up to now, everything ran because you typed something. A routine runs on a schedule. The brief lands whether or not you remember to ask, and the difference between a system you use and one you abandon is almost entirely this.
+**Second, scheduled tasks.** Up to now, everything ran because you typed something. A scheduled task runs on a timetable. The brief lands whether or not you remember to ask, and the difference between a system you use and one you abandon is almost entirely this.
 
 ---
 
@@ -50,7 +54,7 @@ It produces four files:
 
 Click `dashboard.html` in the chat. It opens in the browser pane inside the app.
 
-**It works on a double click from Finder or Explorer too**, with no server and no terminal, because the data is written into the file rather than fetched. That matters: you can send it to a cofounder and it just opens.
+**Click `dashboard.html` in the chat and it opens in a panel beside the chat. It works on a double click from Finder or Explorer too**, with no server and no terminal, because the data is written into the file rather than fetched. That matters: you can send it to a cofounder and it just opens.
 
 ### 3. Read the alarm, and only the alarm
 
@@ -72,49 +76,31 @@ Do it now if it takes ten minutes. Put it in your calendar if it does not.
 
 ### 6. Schedule it
 
-This is the part that outlasts the day.
-
-In the **Code** tab, find **Routines** in the sidebar. Click **New routine**, then choose **Local**.
-
-Fill in four things:
-
-| Field | What to put |
-|---|---|
-| **Name** | Monday growth brief |
-| **Folder** | Your `d2cinsider-ai-bootcamp` folder |
-| **Schedule** | Weekly, Monday, 09:00 |
-| **Instructions** | See below |
-
-For the instructions, paste this:
+This is the part that outlasts the day. In the same chat, paste:
 
 ```
-Run the growth-analyst skill for this brand. Regenerate the brief, the numbers file and the dashboard for the last 7 days.
-
-Then reply with three things only: the headline sentence, the one alarm in a single line, and the path to the dashboard. Nothing else. The full read lives in the file.
+Create a scheduled task that runs every Monday at 9:00 AM on this computer, in this folder. Each time it runs, it should run the growth-analyst skill for my brand, rebuild the brief, the numbers file and the dashboard for the last 7 days, and then reply with three things only: the headline, the one alarm in one line, and the path to the dashboard. When it is set up, tell me where I can see it and how to run it once now to test it.
 ```
 
-**That last paragraph is doing real work.** A recurring job that dumps four pages into your view gets ignored within a month, and then the whole system is invisible to you. Short ping, detail in the file.
+**The "three things only" part is doing real work.** A weekly job that dumps four pages into your view gets ignored within a month. Short ping, detail in the file.
 
-### 7. Know the limits of a local routine
+To see it afterwards, look in the left sidebar: **More**, then **Scheduled**. That is also where you pause, change or delete it. You can create one there by hand too, if the paste does not.
 
-Be clear about what you just set up, because the failure mode is silent:
+### 7. Know its limits
 
-- It runs **on your machine**, which means the **app has to be open and the computer awake** at the scheduled time.
-- If your machine sleeps through Monday 09:00, one catch-up run fires when you wake it. Older misses are dropped.
-- If you close the laptop for a week, you get one brief on your return, not seven.
+Be clear about what you just set up, because the failure is silent:
 
-**If you need it to run whether or not your laptop is open**, that is a cloud routine rather than a local one, and it is a good thing to set up at home rather than during the live session.
+- It runs **on your computer**, so the **app has to be open and the laptop awake** at the scheduled time.
+- If the laptop is asleep on Monday at 9:00, expect the run to be late or missed. Check **Scheduled** to see when it last ran.
 
 ### 8. Test it before you trust it
 
-Do not schedule four routines and walk away. Set this one to run a couple of minutes from now, watch it fire, and confirm the ping is short and the dashboard regenerated.
-
-**Then** change it back to Monday.
+Run it once now, the way the answer to your paste told you to. Confirm the reply is three short lines and the dashboard was rebuilt.
 
 ### 9. Save what you set up (at home)
 
 ```
-Write my-work/growth-analyst/schedule-config.md describing what I just scheduled: the routine name, when it runs, what it produces, how to pause it for a holiday and how to change the time.
+Write my-work/growth-analyst/schedule-config.md describing what I just scheduled: the task name, when it runs, what it produces, how to pause it for a holiday and how to change the time.
 ```
 
 Six months from now, you will not remember. The file will.
@@ -124,10 +110,10 @@ Six months from now, you will not remember. The file will.
 ## Check it worked
 
 - [ ] `my-work/growth-analyst/` has a brief, an index, `data/numbers.json` and `dashboard.html`
-- [ ] The dashboard opens on a double click, with no server
+- [ ] The dashboard opens when you click it
 - [ ] You can state the one alarm in a sentence
 - [ ] The action is done or in your calendar
-- [ ] A routine exists, and **you watched it fire once**
+- [ ] Your Monday task is listed under **More**, then **Scheduled**, and you ran it once
 - [ ] `schedule-config.md` records what you set up
 
 ---
@@ -143,11 +129,11 @@ Good. Read the gaps section. It will tell you which is stale rather than overrid
 **It refused to compute CAC.**
 No spend, or no order count. It will not invent a denominator. Connect the ad account or paste the spend.
 
-**The routine did not fire.**
-The app was closed, or the machine slept. That is expected for a local routine. Check the Routines sidebar for the last run status.
+**The scheduled task did not run.**
+The app was closed, or the laptop was asleep. Check **More**, then **Scheduled**, for when it last ran.
 
-**The routine fired but sent me four pages.**
-Your instructions did not cap the reply. Edit the routine and put the "three things only" paragraph back in.
+**The task ran but sent me four pages.**
+Its instructions did not cap the reply. Edit the task and put the "three things only" paragraph back in.
 
 ---
 

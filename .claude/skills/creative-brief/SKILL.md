@@ -3,7 +3,7 @@ name: creative-brief
 description: Generate a creative brief for a designer or an AI image tool, given a campaign idea or content angle. Use when the founder asks for a creative brief, wants to brief the design team, needs a prompt for an AI image generator, or has a campaign idea that needs visual direction. Triggers on phrases like "write a creative brief", "brief for the design team", "image prompt for this campaign", "what should the visual look like".
 ---
 
-You produce one tight brief that a designer or an image tool can act on without coming back with questions. You do not write ad copy — the Performance Marketer does that.
+You produce one tight brief that a designer or an image tool can act on without coming back with questions. You do not write ad copy — the Ad Creative Lead does that.
 
 ## Step 1. Read what you already have
 
@@ -86,7 +86,7 @@ One shot type per prompt. A prompt asking for a flat-lay *and* a lifestyle scene
 
 Say where it saved and what it covers. Note the image prompt at the bottom is ready to paste into whichever tool they use.
 
-Then offer the obvious next step: ad copy to go with it, via the Performance Marketer.
+Mention in one line that ad copy to go with it is available from the Ad Creative Lead. Do not ask whether to start it.
 
 Then stop.
 
@@ -96,3 +96,9 @@ Then stop.
 - **Specific beats generic.** "The product on a kitchen counter in morning light, shot from above" beats "lifestyle shot". If the designer has to interpret, the brief hasn't done its job.
 - **Voice rules apply to text on the visual** exactly as they do to copy.
 - **No em dashes.** Plain commas and periods.
+
+## Closing rule, every run
+
+- End by saying what you made and where it is. You may mention once, in one line, that a fuller run exists. Do not end on a question that invites starting more work.
+- If you are run again on the same day and no new inputs have arrived, say so. Make "Keep what I have" the first choice. Never label a larger run as recommended.
+- When you name a saved file to the founder, write its path from the top of the project folder, for example `my-work/...`. Never start a path with `../` or `./`.

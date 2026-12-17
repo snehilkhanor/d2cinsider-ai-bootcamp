@@ -8,6 +8,10 @@
 
 ---
 
+> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work or a bigger run, click **Skip** or reply **stop here**. Some questions come with buttons: pick the first option unless you have a reason not to.
+
+---
+
 ## Before you start
 
 - [ ] `CLAUDE.md` filled, including the anti-positioning in Section 3

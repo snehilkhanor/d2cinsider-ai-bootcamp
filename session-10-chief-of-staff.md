@@ -8,6 +8,10 @@
 
 ---
 
+> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work or a bigger run, click **Skip** or reply **stop here**. Some questions come with buttons: pick the first option unless you have a reason not to.
+
+---
+
 ## Before you start
 
 - [ ] Every session from 01 to 09 has produced at least one file in `my-work/`
@@ -74,7 +78,7 @@ Months 2 and 3 get three priorities each and no more. If your month 2 has nine i
 
 ### 6. Settle the standing schedule
 
-The roadmap recommends a schedule rather than setting it up. Read it and decide what you actually want. **Decide now, set them up at home.** The only routine you need running tonight is the Monday brief from Session 09.
+The roadmap recommends a schedule rather than setting it up. Read it and decide what you actually want. **Decide now, set them up at home.** The only scheduled task you need running tonight is the Monday brief from Session 09.
 
 A realistic starting set for a founder with a day job:
 
@@ -86,7 +90,7 @@ A realistic starting set for a founder with a day job:
 
 **Three is plenty.** Six recurring jobs that all ping you is how people end up muting the whole system.
 
-Set each one up in the **Routines** sidebar the same way you did in Session 09, with the same discipline: short ping, detail in the file, test one before scheduling the rest.
+Set each one up the same way you did in Session 09, by asking in the chat, and find them under **More**, then **Scheduled**, with the same discipline: short ping, detail in the file, test one before scheduling the rest.
 
 Once you have connected Gmail, see [`after-the-bootcamp/connectors.md`](after-the-bootcamp/connectors.md), the Chief of Staff can wire them for you instead of listing them:
 
@@ -119,6 +123,8 @@ One thing. Name it, name the day, and name what has to be true for it to go out.
 A founder who ships one thing on Monday ships the next twenty. A founder who ships nothing has a folder.
 
 ---
+
+> **A teammate never ran?** Run the Chief of Staff anyway. It names the gap and does not invent numbers for it.
 
 ## Check it worked
 

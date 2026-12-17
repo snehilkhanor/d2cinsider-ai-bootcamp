@@ -1,10 +1,10 @@
 # The Standing Schedule
 
-Four recurring runs that turn the team into a weekly rhythm. You set them up in the desktop app, the same way you set up the Monday brief in Session 09: **Routines**, then **New routine**, then **Local**.
+Four scheduled tasks that turn the team into a weekly rhythm. You set them up the same way you set up the Monday brief in Session 09: ask in the chat, starting your message with "Create a scheduled task that runs ... on this computer, in this folder", followed by the prompt below. They appear in the sidebar under **More**, then **Scheduled**.
 
-Set up the first one, test it, and live with it for two weeks before adding the next. Four routines you ignore are worse than one you read.
+Set up the first one, test it, and live with it for two weeks before adding the next. Four tasks you ignore are worse than one you read.
 
-All times are IST. Point every routine at your `d2cinsider-ai-bootcamp` folder.
+All times are IST. Point every one at your `d2cinsider-ai-bootcamp` folder.
 
 ## 1. Monday 09:00, the weekly brief
 
@@ -44,7 +44,7 @@ Spawn the captain subagent. Read every teammate's latest index. Tell me the one 
 
 ## Test before you trust
 
-After creating a routine, open it and click **Run now**. Check three things:
+After creating one, run it once straight away. Check three things:
 
 1. It ran against your brand, not an example.
 2. The reply is short.
@@ -52,7 +52,7 @@ After creating a routine, open it and click **Run now**. Check three things:
 
 ## Things to know
 
-- **A local routine runs only while the app is open and the laptop is awake.** If the laptop is shut on Monday at 09:00, nothing happens and nothing tells you.
-- **Pausing.** Going on holiday: open the routine and turn it off. Turn it back on when you return.
+- **A scheduled task on your computer runs only while the app is open and the laptop is awake.** If the laptop is shut on Monday at 09:00, nothing happens and nothing tells you.
+- **Pausing.** Going on holiday: open it under **Scheduled** and turn it off. Turn it back on when you return.
 - **Delivery to email** needs Gmail connected. Until then, the reply waits for you in the app.
-- Review the list once a month. Delete any routine whose replies you have stopped reading.
+- Review the list once a month. Delete any task whose replies you have stopped reading.

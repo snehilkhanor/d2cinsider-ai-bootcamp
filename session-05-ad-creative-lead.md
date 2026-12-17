@@ -4,7 +4,11 @@
 **Pace:** ad history in 5 minutes, the run in 15, winners pattern, index and flags in 20, creative brief in 10, pick the ad to ship in 5
 **Primitive:** parallel dispatch, one parent subagent fanning out to several children
 **Teammate hired:** 05, Ad Creative Lead (the `performance-marketer` subagent and `/creative-brief`)
-**You walk out with:** ads across two angles, and a creative brief a designer could act on today
+**You walk out with:** ads across one or two angles, and a creative brief a designer could act on today
+
+---
+
+> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work or a bigger run, click **Skip** or reply **stop here**. Some questions come with buttons: pick the first option unless you have a reason not to.
 
 ---
 
@@ -90,7 +94,7 @@ Look especially for:
 /creative-brief
 ```
 
-It will ask which campaign, because a brief built on a guess wastes a designer's day. Name the angle you want to shoot.
+It asks two things, each with buttons: which campaign the brief is for, then whether its read of the angle is right. Pick the angle you want to shoot, then confirm. It mentions that ad copy is available. You do not need it today.
 
 You get one committed visual direction: the angle in a sentence, why now with the customer theme and its count, three things the visual must contain, tone from your always and never lists, what it must not show including your category's specific visual clichés, two craft references that are deliberately not competitors, and an image prompt.
 
@@ -111,7 +115,7 @@ Take the control ad, the one that matches your winning pattern. Put it live with
 ## Check it worked
 
 - [ ] `my-work/performance-marketer/<date>-winners-pattern.md` exists and describes your real ads
-- [ ] At least two angle folders, each with `meta.md`, `google.md` and `creative-brief.md`
+- [ ] One or two angle folders (one if you gave it no past ads), each with `meta.md`, `google.md` and `creative-brief.md`
 - [ ] An index naming the strongest ad and every flag
 - [ ] One creative brief with an image prompt and a negative prompt
 - [ ] The image prompt saved, ready to paste into an image tool

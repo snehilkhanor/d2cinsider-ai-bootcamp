@@ -114,13 +114,19 @@ At the bottom right of the window, next to the model name, is the mode. **It sho
 
 ## 8. Fill your brand folder
 
-The paste in step 3 already made a `brand-brain/` folder for you, with empty files to fill. Paste this to open its guide:
+The paste in step 3 made a `brand-brain/` folder with empty template files in it. **Leave those templates where they are.** Add your own material next to them. Any format is fine, and you do not need to convert or rename anything.
 
-```
-Open brand-brain/README.md and tell me which file to fill first.
-```
+Three ways to hand a file to Claude, all of which work:
 
-Then start filling the files with your real data. This is the pre-work that matters. Whatever you get done before Session 01 makes every session after it better.
+1. **Drag the file into the chat** and say what it is: "these are my customer reviews, save them into brand-brain".
+2. **Paste the text** into the chat with the same kind of line on top.
+3. **Copy the file into the `brand-brain` folder yourself**, in Finder or Explorer.
+
+Raw is fine. Screenshots, PDFs and messy exports all work. For an Excel sheet, save it as CSV first, it reads most reliably.
+
+You do not need to sort anything into the templates. On bootcamp day, the first teammate does that for you.
+
+This is the pre-work that matters. Whatever you add before Session 01 makes every session after it better.
 
 ---
 

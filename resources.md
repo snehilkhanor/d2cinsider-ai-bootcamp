@@ -31,7 +31,7 @@ If a tool is not in that list, you have two choices, and neither needs you to wr
 |---|---|---|
 | **Shopify** | Growth Analyst, Marketplace Manager, Support and Retention Manager, Customer Researcher | Orders, products, customers and stock. The Growth Analyst stops estimating and starts measuring |
 | **Google Drive** | Brand Strategist, Content Director, Ad Creative Lead | Brand assets, shared folders, creative handed to an agency |
-| **Gmail** | Ops Lead, Customer Researcher | Vendor threads and support emails. Also lets routines email you their summary |
+| **Gmail** | Ops Lead, Customer Researcher | Vendor threads and support emails. Also lets scheduled tasks email you their summary |
 
 ## Then, as your brand needs them
 

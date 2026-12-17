@@ -8,6 +8,10 @@
 
 ---
 
+> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work or a bigger run, click **Skip** or reply **stop here**. Some questions come with buttons: pick the first option unless you have a reason not to.
+
+---
+
 ## Before you start
 
 - [ ] Session 0 done, `/` shows your roster
@@ -30,7 +34,7 @@ Two skills do this job. They differ only in where they start.
 
 | Skill | Start here if |
 |---|---|
-| `/brand-brain` | You filled in some of `brand-brain/`. It reads your files first, then asks only about gaps. |
+| `/brand-brain` | You filled in some of `brand-brain/`. It sorts whatever you put in `brand-brain/` into the right places, tells you which topics it already has a file for, and asks you only about the rest. |
 | `/interview-me` | You arrived cold. It asks you everything, section by section, and writes from your answers. |
 
 Most founders should run `/brand-brain`. It handles both cases: share a file when you have one, talk it through when you do not.
@@ -110,12 +114,17 @@ It shows you the whole file in one block. Read it. Then say yes and it writes `C
 
 ---
 
+> **`CLAUDE.md` does not exist until the interview ends.** It is written after the voice test, when you say yes to saving. If you cannot see it yet, you are not finished. If you run out of time, paste: `We are out of time. Mark every topic we have not covered as TODO, run the voice test now, and then save CLAUDE.md.`
+
+After saving, it also fills the empty templates in `brand-brain/` from what you told it, and lists which ones. Anything marked `[CONFIRM]` is its inference for you to check.
+
 ## Check it worked
 
 - [ ] `CLAUDE.md` exists at the repo root. Click it in the chat to open it in the file pane.
 - [ ] Sections 1 to 7 are filled with your real answers, not brackets
 - [ ] Section 7 carries an ALWAYS list, a NEVER list, a reading level and your compliance wall
 - [ ] The voice test scored 4 or 5
+- [ ] You clicked `CLAUDE.md` in the chat and it opened
 - [ ] Anything you skipped is marked `TODO` with a note on what is missing
 
 **The real test.** Start a new prompt and type:

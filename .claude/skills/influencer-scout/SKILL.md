@@ -197,7 +197,7 @@ Safety flags raised: <count>
 ## Source citations
 - CLAUDE.md sections used
 - VoC themes used (file path + theme)
-- Market Analyst observations used (file path)
+- Competitive Analyst observations used (file path)
 - Reference docs used (rate card, playbook, cheatsheet)
 
 ## What I did not do
@@ -234,3 +234,9 @@ Stop.
 - **Walk before you negotiate hard.** A bad deal at a great price is still a bad deal.
 - **Surface red flags, do not hide them.** Even when the founder is excited about a creator, the five red-flag checks run and produce a verdict.
 - **No em dashes.**
+
+## Closing rule, every run
+
+- End by saying what you made and where it is. You may mention once, in one line, that a fuller run exists. Do not end on a question that invites starting more work.
+- If you are run again on the same day and no new inputs have arrived, say so. Make "Keep what I have" the first choice. Never label a larger run as recommended.
+- When you name a saved file to the founder, write its path from the top of the project folder, for example `my-work/...`. Never start a path with `../` or `./`.

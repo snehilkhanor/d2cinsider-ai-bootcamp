@@ -8,6 +8,10 @@
 
 ---
 
+> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work or a bigger run, click **Skip** or reply **stop here**. Some questions come with buttons: pick the first option unless you have a reason not to.
+
+---
+
 ## Before you start
 
 - [ ] `CLAUDE.md` exists and passed its voice test in Session 01
@@ -95,6 +99,7 @@ Compare [`gur-and-ghee/my-work/voice-of-customer/`](examples/gur-and-ghee/my-wor
 
 - [ ] `my-work/market-analyst/` has a dated intel report
 - [ ] `my-work/voice-of-customer/` has a dated customer voice report
+- [ ] Each of the two folders also has a short dated index file
 - [ ] You answered at least one "what only you can answer" question back into `brand-brain/`
 
 ---

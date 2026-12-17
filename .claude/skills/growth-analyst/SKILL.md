@@ -40,7 +40,7 @@ If a metric can't be computed at all, mark it "no data" and explain why. Never i
 
 Do not run growth-stage metrics on an early-stage brand. The volume is too thin and the brief will manufacture signal out of noise.
 
-**Under ₹1Cr.** Skip CAC, blended ROAS and trend tables entirely — there isn't enough volume for them to mean anything. Run: orders over 7 days and 28 days, first-time-to-repeat rate, AOV, top channel by orders (not by spend), and the top complaint theme from the Voice of Customer report. If the founder has written down a CAC, report *their* number, marked as their estimate. Do not compute a live one.
+**Under ₹1Cr.** Skip CAC, blended ROAS and trend tables entirely — there isn't enough volume for them to mean anything. Run: orders over 7 days and 28 days, first-time-to-repeat rate, AOV, top channel by orders (not by spend), and the top complaint theme from the Customer Researcher report. If the founder has written down a CAC, report *their* number, marked as their estimate. Do not compute a live one.
 
 **₹1Cr to ₹50Cr.** The standard set: revenue over 7 days, trend against prior week, trend against the 4-week average, AOV, blended CAC (ad spend over new customers), repeat purchase rate, and ROAS by channel.
 
@@ -116,10 +116,10 @@ hides a 20% online drop offset by an offline lift.>
 |---|---|---|---|---|
 
 ## What shaped this brief
-- Voice of Customer: <theme, if one crossed 20% of new tickets>
-- Market Analyst: <competitor move, if flagged>
-- Content Lead: <a piece that shipped, if it tracks a metric move>
-- Performance Marketer: <an ad change, if it tracks>
+- Customer Researcher: <theme, if one crossed 20% of new tickets>
+- Competitive Analyst: <competitor move, if flagged>
+- Content Director: <a piece that shipped, if it tracks a metric move>
+- Ad Creative Lead: <an ad change, if it tracks>
 
 ## Not covered
 - <metric or channel skipped, and why>
@@ -199,3 +199,9 @@ Then stop.
 - **Trends beat snapshots.** Always read last week's brief. A number without its direction is half a number.
 - **The file is the truth, the dashboard is the view.** The brief and the JSON carry the data. The dashboard renders it.
 - **No em dashes.** Plain commas and periods.
+
+## Closing rule, every run
+
+- End by saying what you made and where it is. You may mention once, in one line, that a fuller run exists. Do not end on a question that invites starting more work.
+- If you are run again on the same day and no new inputs have arrived, say so. Make "Keep what I have" the first choice. Never label a larger run as recommended.
+- When you name a saved file to the founder, write its path from the top of the project folder, for example `my-work/...`. Never start a path with `../` or `./`.

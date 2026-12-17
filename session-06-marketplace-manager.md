@@ -8,9 +8,14 @@
 
 ---
 
+> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work or a bigger run, click **Skip** or reply **stop here**. Some questions come with buttons: pick the first option unless you have a reason not to.
+
+---
+
 ## Before you start
 
-- [ ] The current text of your top product pages pasted into `brand-brain/`, plus any conversion numbers you have. A screenshot of your store analytics is enough
+- [ ] The current text of two product pages ready to paste. The teammate asks for it, so it can show a before and after. If a page does not exist yet, reply "skip, no live page"
+- [ ] Any conversion numbers you have. A screenshot of your store analytics is enough. With none, it picks the two pages itself and says why. You can name different ones
 - [ ] customer voice report in `my-work/`
 - [ ] competitor report in `my-work/`
 - [ ] `brand-brain/nominated-skus.md` filled, if you want to choose the pages yourself
