@@ -10,6 +10,8 @@ This handbook is the map. Each session has its own file. Open one at a time. Eve
 
 ---
 
+> **One page to keep open:** [`cheat-sheet.md`](cheat-sheet.md), or print [`cheat-sheet.pdf`](cheat-sheet.pdf).
+
 ## How this runs
 
 Everything happens in the **Claude Code desktop app**, the Mac or Windows application. You will not open a terminal. You install an app, point it at a folder, and type in a chat box.

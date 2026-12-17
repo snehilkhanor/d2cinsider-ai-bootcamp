@@ -57,6 +57,7 @@ d2cinsider-ai-bootcamp/
 ├── session-00-setup.md              pre-work, do it at home
 ├── practice-lab.md                  optional 15 minute warm-up
 ├── catch-up.md                      if you did not do the pre-work
+├── cheat-sheet.md                   one page: how to use this folder (also as cheat-sheet.pdf)
 ├── prompt-library.md                every prompt from the day, in one file
 ├── session-01 ... session-10        one file per live session
 ├── after-the-bootcamp/              connectors and influencer scout, for the weeks after
