@@ -122,6 +122,8 @@ Three ways to hand a file to Claude, all of which work:
 2. **Paste the text** into the chat with the same kind of line on top.
 3. **Copy the file into the `brand-brain` folder yourself**, in Finder or Explorer.
 
+**Add your product photos too.** Put your logo and one clear front-of-pack photo of each top product into `brand-brain/product-images/`. Your ad and content teammates tell you to attach these when you make images, so the picture shows your real product and not a guess.
+
 Raw is fine. Screenshots, PDFs and messy exports all work. For an Excel sheet, save it as CSV first, it reads most reliably.
 
 You do not need to sort anything into the templates. On bootcamp day, the first teammate does that for you.

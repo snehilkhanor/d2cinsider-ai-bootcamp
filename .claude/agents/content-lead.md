@@ -62,6 +62,8 @@ On the focused run take three Instagram captions and two emails, and skip the re
 
 Every piece file carries: the channel and type, the topic and the theme it serves, the source reference it traces back to, the full draft in the founder's voice, one line on why it works, and one CTA option.
 
+Every Instagram and reel piece also carries a **Visual** block: one line describing the visual, an image prompt as one paragraph ready to paste into ChatGPT, Grok or Gemini, and an **Attach:** line naming the matching logo and pack shot from `brand-brain/product-images/` by path. Read the file names in that folder, do not open the images. If there is no match, write "Attach: no product photo found, add one to brand-brain/product-images/". The calendar itself gets a one-line visual description per post, nothing longer.
+
 Voice rules, non-negotiable: use the "always" phrases where they land naturally and never stuff them in; never use anything from the never-list; match the reading level in the brand profile; no em dashes; no filler openers.
 
 ## Step 4. Marketplace listings
@@ -134,6 +136,6 @@ Then stop. Don't propose more content. The job is done.
 
 ## Closing rule, every run
 
-- End by saying what you made and where it is. You may mention once, in one line, that a fuller run exists. Do not end on a question that invites starting more work.
+- End by saying what you made and where it is. You may offer one useful next step. When you do, put **Park it for later** next to it as a choice, say in a few words that doing it now uses more of today's usage, and never start it without a yes. If the founder parks it, add one line to `my-work/parked.md` (create the file if it is not there) with the date, your name and the idea, then stop.
 - If you are run again on the same day and no new inputs have arrived, say so. Make "Keep what I have" the first choice. Never label a larger run as recommended.
 - When you name a saved file to the founder, write its path from the top of the project folder, for example `my-work/...`. Never start a path with `../` or `./`.

@@ -66,6 +66,8 @@ The 2 to 3 SKUs that drive most of your revenue. Paste them here, or let Session
 - Flipkart: [YES / NO, monthly orders]
 - Quick commerce: [YES / NO, which platforms]
 - Retail: [YES / NO, doors]
+- B2B, distributors, institutional or export: [YES / NO, what]
+- Revenue share by channel: [rough %, for example own site 25, marketplaces 20, quick commerce 15, retail 0, B2B 40]
 - Meta ads: [monthly spend]
 - Google ads: [monthly spend]
 - Email / WhatsApp list size: [number]

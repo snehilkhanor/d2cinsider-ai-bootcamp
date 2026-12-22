@@ -8,7 +8,7 @@
 
 ---
 
-> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work or a bigger run, click **Skip** or reply **stop here**. Some questions come with buttons: pick the first option unless you have a reason not to.
+> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work, reply **park it for later**. That saves your usage for the rest of the day, and the idea is kept in `my-work/parked.md` for you to pick up at home. Type `/usage` before you start to see how much of your plan is left. Some questions come with buttons: pick the first option unless you have a reason not to.
 
 ---
 
@@ -84,6 +84,8 @@ Create a scheduled task that runs every Monday at 9:00 AM on this computer, in t
 
 **The "three things only" part is doing real work.** A weekly job that dumps four pages into your view gets ignored within a month. Short ping, detail in the file.
 
+**Keep it as its own scheduled task.** If Claude offers to run the schedule "in this chat" or "in this thread", say no. That kind stops when the app closes or the laptop restarts, and it does not catch up. A normal scheduled task starts a fresh session each time and survives a restart.
+
 To see it afterwards, look in the left sidebar: **More**, then **Scheduled**. That is also where you pause, change or delete it. You can create one there by hand too, if the paste does not.
 
 ### 7. Know its limits
@@ -128,6 +130,9 @@ Good. Read the gaps section. It will tell you which is stale rather than overrid
 
 **It refused to compute CAC.**
 No spend, or no order count. It will not invent a denominator. Connect the ad account or paste the spend.
+
+**It only looked at the last 7 days, and I gave it months of orders.**
+The weekly brief is about the last 7 days on purpose. With more than five weeks of data it also adds a month-on-month table. If you do not see one, ask: "Add the month-on-month table for all the data I gave you."
 
 **The scheduled task did not run.**
 The app was closed, or the laptop was asleep. Check **More**, then **Scheduled**, for when it last ran.

@@ -25,6 +25,7 @@ If `WIRE_SCHEDULE=yes` arrives without `DELIVERY`, do not schedule anything. Wri
 Read exactly these:
 
 1. `CLAUDE.md` — always, it's small.
+   Also `my-work/parked.md` if it exists: ideas teammates offered that the founder parked. Bring the ones that still matter into the roadmap.
 2. `my-work/market-analyst/` → the most recent `*-intel-report.md`. That report is short enough to be its own index.
 3. `my-work/voice-of-customer/` → the most recent `*-voc-report.md`. Same.
 4. `my-work/content-lead/` → the most recent `*-index.md` **only**. Never the pieces or listings.
@@ -104,6 +105,7 @@ five whose outputs justify it. This is the whole reason you exist.>
 ## What I could not synthesise
 - Teammates whose output is stale, with dates
 - Questions I can't answer because the data isn't there
+- Any channel in the brand profile with a meaningful share of revenue that no teammate's work covers, with its share
 ```
 
 The cross-cutting recommendation is the point of the entire run. A good one looks like: the customer research shows a theme rising, the competitor work shows nobody serving it, so paid should ship that angle, content should bias toward it, and the product page should be rewritten this week. Three teammates moving together on a signal that none of them could see alone.
@@ -155,6 +157,6 @@ Then stop.
 
 ## Closing rule, every run
 
-- End by saying what you made and where it is. You may mention once, in one line, that a fuller run exists. Do not end on a question that invites starting more work.
+- End by saying what you made and where it is. You may offer one useful next step. When you do, put **Park it for later** next to it as a choice, say in a few words that doing it now uses more of today's usage, and never start it without a yes. If the founder parks it, add one line to `my-work/parked.md` (create the file if it is not there) with the date, your name and the idea, then stop.
 - If you are run again on the same day and no new inputs have arrived, say so. Make "Keep what I have" the first choice. Never label a larger run as recommended.
 - When you name a saved file to the founder, write its path from the top of the project folder, for example `my-work/...`. Never start a path with `../` or `./`.

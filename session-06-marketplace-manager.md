@@ -8,7 +8,9 @@
 
 ---
 
-> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work or a bigger run, click **Skip** or reply **stop here**. Some questions come with buttons: pick the first option unless you have a reason not to.
+> **If your store is connected.** These teammates write files in `my-work/`. They should not change your live store. If one offers to push a draft, read which fields it will change before you say yes, and do not press Publish today.
+
+> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work, reply **park it for later**. That saves your usage for the rest of the day, and the idea is kept in `my-work/parked.md` for you to pick up at home. Type `/usage` before you start to see how much of your plan is left. Some questions come with buttons: pick the first option unless you have a reason not to.
 
 ---
 

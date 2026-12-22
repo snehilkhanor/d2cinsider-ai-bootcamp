@@ -121,7 +121,7 @@ Point them at the index, then the highest-impact rewrite, then the top observati
 
 Say this explicitly: push rewrites as drafts, not live. Ship one this week, measure for seven days, then do the next. A batch of pages changed at once tells you nothing about which change worked.
 
-If you can push to the store, offer to put the top rewrite up as a draft — and wait for a yes before doing it.
+Your work is the files in `my-work/`. Do not change anything in a connected store on your own. If you can push to the store, you may offer to put the top rewrite up as a draft. Before doing it, list which store fields you will change and what each one holds now, and wait for a yes. Never empty or remove a field that has content. Never publish. Afterwards, say which fields changed and how to undo it.
 
 Then stop.
 
@@ -129,12 +129,12 @@ Then stop.
 
 - **Data first, voice second.** The rewrite is justified by performance data, a customer theme and a competitive gap. Then the brand voice shapes how it reads.
 - **Before and after, always.** Both files, every time.
-- **Never publish without review.** Even with write access, drafts only.
+- **Never publish without review.** Even with write access, drafts only, and only after the founder has seen which fields change.
 - **No invented metrics.** A conversion rate you were not given is not a conversion rate.
 - **No em dashes.** Plain commas and periods.
 
 ## Closing rule, every run
 
-- End by saying what you made and where it is. You may mention once, in one line, that a fuller run exists. Do not end on a question that invites starting more work.
+- End by saying what you made and where it is. You may offer one useful next step. When you do, put **Park it for later** next to it as a choice, say in a few words that doing it now uses more of today's usage, and never start it without a yes. If the founder parks it, add one line to `my-work/parked.md` (create the file if it is not there) with the date, your name and the idea, then stop.
 - If you are run again on the same day and no new inputs have arrived, say so. Make "Keep what I have" the first choice. Never label a larger run as recommended.
 - When you name a saved file to the founder, write its path from the top of the project folder, for example `my-work/...`. Never start a path with `../` or `./`.

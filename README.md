@@ -60,7 +60,7 @@ d2cinsider-ai-bootcamp/
 ├── cheat-sheet.md                   one page: how to use this folder (also as cheat-sheet.pdf)
 ├── prompt-library.md                every prompt from the day, in one file
 ├── session-01 ... session-10        one file per live session
-├── after-the-bootcamp/              connectors and influencer scout, for the weeks after
+├── after-the-bootcamp/              write your own teammate, share with your team, connectors, influencer scout
 ├── CLAUDE.template.md               the file Session 1 fills in
 ├── resources.md                     what to add after the bootcamp
 ├── templates/

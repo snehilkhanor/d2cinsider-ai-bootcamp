@@ -94,6 +94,18 @@ Save everything below into brand-brain/reviews.md exactly as written. Do not tid
 Save each of the pieces below as its own file in brand-brain/voice-dna/. Do not edit a word.
 ```
 
+**Situation 2, faster: let Claude research you, and bring what ChatGPT already knows**
+
+```
+I am attending the bootcamp today and my pre-work is not done. My brand is [brand name], website [address]. Copy templates/brand-brain to brand-brain/ if it does not exist yet. Then research my brand online and fill the brand-brain files with what you find: positioning.md, products.csv, competitors.md and reviews.md. Use only what you can find, give the source for each thing, and mark anything you are unsure of as [CONFIRM]. Do not invent numbers. Separately, I have talked about my business a lot in ChatGPT and in the Claude chat app. Write me one prompt I can paste into each of them that asks for everything they know about my brand, in the sections you need. I will paste their answers back here.
+```
+
+**Situation 2, faster: paste the answers back**
+
+```
+Below are the answers from ChatGPT and from Claude chat, one after the other. Use them to fill the gaps in my brand-brain files. Where they disagree with each other or with what you found online, keep both and mark the line [CONFIRM]. Save anything written in my own words into brand-brain/voice-dna/. Then show me a table of each brand-brain file and whether it is filled, part filled or still empty.
+```
+
 **Situation 3: you have nothing to paste**
 
 ```
@@ -158,6 +170,14 @@ Use the content-lead agent to produce this month's content.
 
 ```
 Use the content-lead agent with FULL_RUN=yes to produce this month's content.
+```
+
+---
+
+**Add a visual and an image prompt to every post**
+
+```
+For every post in my calendar that needs a picture, add a one-line description of the visual and an image prompt I can paste into ChatGPT, Grok or Gemini. End each prompt with an Attach line naming my logo and the matching product photo from brand-brain/product-images/.
 ```
 
 ---
@@ -326,6 +346,22 @@ Use the connected store for order and customer data, and search Gmail for custom
 
 ```
 Re-run the sentiment cut for only the five SKUs in brand-brain/nominated-skus.md, and tell me which of the five has the biggest gap between its rating and its conversion rate.
+```
+
+---
+
+## [After the bootcamp: write your own teammate](after-the-bootcamp/write-your-own-skill.md)
+
+**Create a new teammate, fill in the square brackets**
+
+```
+I want a new teammate called [name-with-dashes]. Its job: [what it should do, in one or two sentences]. It must read CLAUDE.md first. It also reads [which files or folders in brand-brain/ or my-work/ it needs, or "nothing else"]. It saves its work in my-work/[name-with-dashes]/ and writes a short dated index file there, like the other teammates do. Create it as a skill at .claude/skills/[name-with-dashes]/SKILL.md. Ask me questions about how I want this job done before you write it. Do not guess.
+```
+
+**Add it to the Chief of Staff's roster**
+
+```
+I have a new teammate called [name]. Add it to your roster and to my command center.
 ```
 
 ---

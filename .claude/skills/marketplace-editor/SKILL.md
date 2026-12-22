@@ -117,12 +117,12 @@ Then stop.
 - **The marketplace shopper is a different person.** Write for them, not for the brand site.
 - **Specs beat story here.** The story lives in the third module, never in the title.
 - **No phantom certifications.** Real licence numbers or nothing.
-- **Never publish without review.** Drafts and hand-offs, not live changes.
+- **Never publish without review.** Drafts and hand-offs, not live changes. If a marketplace or store is connected, do not change a listing on your own. Write the files, and change a listing only when the founder asks, after showing which fields change. Never empty a field that has content.
 - **No invented competitor claims.** Every "where they beat us" cites a real observation.
 - **No em dashes.** Plain commas and periods.
 
 ## Closing rule, every run
 
-- End by saying what you made and where it is. You may mention once, in one line, that a fuller run exists. Do not end on a question that invites starting more work.
+- End by saying what you made and where it is. You may offer one useful next step. When you do, put **Park it for later** next to it as a choice, say in a few words that doing it now uses more of today's usage, and never start it without a yes. If the founder parks it, add one line to `my-work/parked.md` (create the file if it is not there) with the date, your name and the idea, then stop.
 - If you are run again on the same day and no new inputs have arrived, say so. Make "Keep what I have" the first choice. Never label a larger run as recommended.
 - When you name a saved file to the founder, write its path from the top of the project folder, for example `my-work/...`. Never start a path with `../` or `./`.

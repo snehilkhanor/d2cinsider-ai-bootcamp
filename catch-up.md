@@ -40,6 +40,28 @@ Save each of the pieces below as its own file in brand-brain/voice-dna/. Do not 
 
 That is enough to run the whole day on your own brand. Session 01 interviews you for anything still missing.
 
+## Situation 2, faster: let Claude research you, and bring what ChatGPT already knows
+
+Use this if you have talked about your business with ChatGPT or the Claude chat app, even if you have no files ready. About fifteen minutes. It uses more of your plan than the three pastes above, so check `/usage` afterwards.
+
+**Paste 1, in the Code tab.** Put your brand name and website in:
+
+```
+I am attending the bootcamp today and my pre-work is not done. My brand is [brand name], website [address]. Copy templates/brand-brain to brand-brain/ if it does not exist yet. Then research my brand online and fill the brand-brain files with what you find: positioning.md, products.csv, competitors.md and reviews.md. Use only what you can find, give the source for each thing, and mark anything you are unsure of as [CONFIRM]. Do not invent numbers. Separately, I have talked about my business a lot in ChatGPT and in the Claude chat app. Write me one prompt I can paste into each of them that asks for everything they know about my brand, in the sections you need. I will paste their answers back here.
+```
+
+Claude researches your brand, fills what it can, and gives you a prompt in a box.
+
+**Then collect the answers.** Copy that prompt. Paste it into ChatGPT and send it. Paste it into the Claude chat app and send it. If you only use one of them, do only that one. Copy each full answer.
+
+**Paste 2, back in the same Code chat.** Put this line on top, then paste the answers under it:
+
+```
+Below are the answers from ChatGPT and from Claude chat, one after the other. Use them to fill the gaps in my brand-brain files. Where they disagree with each other or with what you found online, keep both and mark the line [CONFIRM]. Save anything written in my own words into brand-brain/voice-dna/. Then show me a table of each brand-brain file and whether it is filled, part filled or still empty.
+```
+
+Read the table. Anything marked [CONFIRM] is a guess: fix the ones you can now, and the rest tonight.
+
 ## Situation 3: you have nothing to paste
 
 No website yet, no reviews, or you are on a phone hotspot with no access to your files. Borrow the sample brand for today:

@@ -22,6 +22,7 @@ Everything you put in here is read by your teammates. Nothing in here is committ
 | `nominated-skus.md` | Sessions 3 and 7 | The five SKUs and one page you want the work aimed at. |
 | `ads/ad-copy-bank.md` | Session 05 | Recent ad copy that ran, with any performance note you have. |
 | `voice-dna/` | Sessions 1, 2 and 6 | Things you actually wrote. PDPs, emails, captions, WhatsApp replies. |
+| `product-images/` | Sessions 04 and 05 | Your logo and a clear photo of each top product. Image prompts tell you to attach these. |
 
 ## The one that matters most
 

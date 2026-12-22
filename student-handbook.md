@@ -100,9 +100,13 @@ Every skill and subagent asks you to pick scope before it starts.
 
 Pick Default during the live day. Re-run in Power at home when nobody is waiting for you.
 
+**Save your usage: park it for later.** Your teammates are proactive. They will offer useful extra work, and each offer comes with a **Park it for later** choice. During the live day, park it. The idea is saved in `my-work/parked.md`, and you can say yes at home. Type `/usage` at the start of each session to see how much of your plan is left. If you started late, this matters twice as much.
+
 ---
 
 ## After the bootcamp
+
+Two things founders ask for first: [write your own teammate](after-the-bootcamp/write-your-own-skill.md), and [share your AI team with your human team](after-the-bootcamp/share-with-your-team.md).
 
 Re-run any teammate any week by opening their session file and repeating the steps. They compound. Brand Strategist gets richer, Competitive Analyst keeps tracking, Growth Analyst sharpens as your data grows.
 

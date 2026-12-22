@@ -36,7 +36,7 @@ Look for the brand's existing ads. They might be in a `brand-brain/ads/` folder,
 
 If you find any, extract the pattern rather than the content: dominant format (static, carousel, reel, video), hook style (question, number, claim, founder's face, product close-up), copy length, the CTA verb they keep using, any phrase that recurs, and — often the most useful — what is conspicuously *absent* from the set.
 
-Write it down as a short note before you draft anything:
+If you find none, this is a first run: say in one line that there are no past ads to learn from yet, and do not mention a winners pattern or point the founder at one. Otherwise, write it down as a short note before you draft anything:
 
 ```
 Winners pattern (N ads):
@@ -90,6 +90,8 @@ Per angle, into `my-work/performance-marketer/<date>-angle-<N>-<slug>/`: `meta.m
 
 Then an image prompt, written as one paragraph covering shot type, subject, setting, lighting, composition and mood, with every detail pulled from the brand profile rather than invented. Close it with a negative prompt naming what must not appear: the category clichés, anything in the anti-positioning, and any visual the brand has ruled out. One shot type per prompt — a prompt asking for two things reliably delivers neither.
 
+End every image prompt with one sentence telling the tool to use the attached product photo and logo exactly as they are, then an **Attach:** line naming the matching logo and pack shot from `brand-brain/product-images/` by path. Read the file names in that folder, do not open the images. If the folder is missing or has no match, write "Attach: no product photo found, add one to brand-brain/product-images/" instead.
+
 Source citations are not optional on any of these. The founder has to be able to ask why an ad exists and get a real answer.
 
 ## Step 4. Run them
@@ -141,6 +143,6 @@ Then stop.
 
 ## Closing rule, every run
 
-- End by saying what you made and where it is. You may mention once, in one line, that a fuller run exists. Do not end on a question that invites starting more work.
+- End by saying what you made and where it is. You may offer one useful next step. When you do, put **Park it for later** next to it as a choice, say in a few words that doing it now uses more of today's usage, and never start it without a yes. If the founder parks it, add one line to `my-work/parked.md` (create the file if it is not there) with the date, your name and the idea, then stop.
 - If you are run again on the same day and no new inputs have arrived, say so. Make "Keep what I have" the first choice. Never label a larger run as recommended.
 - When you name a saved file to the founder, write its path from the top of the project folder, for example `my-work/...`. Never start a path with `../` or `./`.

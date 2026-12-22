@@ -8,7 +8,7 @@
 
 ---
 
-> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work or a bigger run, click **Skip** or reply **stop here**. Some questions come with buttons: pick the first option unless you have a reason not to.
+> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work, reply **park it for later**. That saves your usage for the rest of the day, and the idea is kept in `my-work/parked.md` for you to pick up at home. Type `/usage` before you start to see how much of your plan is left. Some questions come with buttons: pick the first option unless you have a reason not to.
 
 ---
 
@@ -102,7 +102,7 @@ You get one committed visual direction: the angle in a sentence, why now with th
 
 ### 7. Turn the brief into an image
 
-The brief ends with a finished image prompt and a negative prompt. Copy the prompt and paste it into an image tool you already use, such as ChatGPT or Grok.
+The brief ends with a finished image prompt, a negative prompt and an **Attach with the prompt** list. Open an image tool you already use, such as ChatGPT, Grok or Gemini. **Attach the files it lists first**, your pack shot and logo from `brand-brain/product-images/`, then paste the prompt. Without the attachments the tool invents a product that only looks a bit like yours.
 
 **The thinking is in the prompt.** The tool only decides where the pixels get made, so use whichever one you already pay for. During the live session, save the prompt and move on. Generate the image at home.
 
@@ -130,6 +130,9 @@ It will say so once and carry on from your customer themes instead. Fill `brand-
 
 **The ads are good but they all sound the same.**
 Angles too close together. Force distance: `ANGLES=1,3` puts hero product against anti-positioning, which cannot converge.
+
+**The product in the image is not my product.**
+You pasted the prompt without the photos. Attach your pack shot and logo, paste the prompt again and add: "use the attached product and logo exactly as they are". If `brand-brain/product-images/` is empty, add the photos there first.
 
 **The image I generated has garbled text in it.**
 Image tools are unreliable at lettering. Generate the picture with no text, then add the headline yourself in Canva or any design tool.

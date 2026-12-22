@@ -20,7 +20,7 @@ Founder-written figures are the source of truth. Live data is enrichment on top.
 
 1. **`CLAUDE.md`** in the brand folder — channels, spend, revenue stage. Check the brand basics for an offline revenue percentage. If one is there, the brief has to split online and offline (step 4).
 2. **The founder's unit economics.** CAC, LTV, AOV, gross margin, contribution margin, channel mix. These may live in `brand-brain/unit-economics.md`, in the brand profile itself, or nowhere yet. If you can't find them, ask once, plainly: "Do you have CAC, LTV, AOV and gross margin written down anywhere? Paste them and I'll use yours — otherwise I'll work from live data and mark them as computed." Never hunt silently.
-3. **Store data**, from a live connection if there is one, otherwise from exported files. Look in `brand-brain/` for an orders, products or customers export (CSV) and treat it exactly as you would live data, naming each file in the brief's sources. From it: orders over 7, 28 and 90 days; revenue by product and channel; first-time versus repeat buyers; AOV; customer count and lifetime value spread.
+3. **Store data**, from a live connection if there is one, otherwise from exported files. Look in `brand-brain/` for an orders, products or customers export (CSV) and treat it exactly as you would live data, naming each file in the brief's sources. From it: orders over 7, 28 and 90 days; revenue by product and channel; first-time versus repeat buyers; AOV; customer count and lifetime value spread. Note the first and last date in the data. If it covers more than five weeks, you also owe the month-on-month table in step 4.
 4. **Ad platform data**, from a live connection, an export in `brand-brain/`, or a screenshot the founder pastes: spend over 7 days, attributed conversions, CPM, CPC and CTR per campaign.
 5. **Last week's brief**, if there is one, for the trend comparison.
 
@@ -105,6 +105,12 @@ Otherwise:
 | Ad spend | | | | |
 | Blended CAC | | | | |
 | ROAS | | | | |
+
+## Month on month
+<only when the data covers more than five weeks. One row per calendar month
+in the data: revenue, orders, AOV, new customers, repeat purchase rate.
+Mark a part month as partial. Two lines under the table on what changed
+and the likely reason.>
 
 ## Online vs offline
 <only when the brand profile carries an offline percentage. Goes above the
@@ -194,7 +200,7 @@ Then stop.
 
 - **One alarm, not five.** If everything is flagged, nothing is.
 - **No invented metrics.** No COGS means no gross margin. Say so.
-- **Honest windows.** Last 7 days means last 7 days, not last-Monday-to-now.
+- **Honest windows.** Last 7 days means last 7 days, not last-Monday-to-now. Say in the headline which dates the brief covers and how much data you were given, for example "last 7 days of 4 months of orders", so nobody thinks the rest was ignored.
 - **Action over observation.** Every brief ends with one thing to do.
 - **Trends beat snapshots.** Always read last week's brief. A number without its direction is half a number.
 - **The file is the truth, the dashboard is the view.** The brief and the JSON carry the data. The dashboard renders it.
@@ -202,6 +208,6 @@ Then stop.
 
 ## Closing rule, every run
 
-- End by saying what you made and where it is. You may mention once, in one line, that a fuller run exists. Do not end on a question that invites starting more work.
+- End by saying what you made and where it is. You may offer one useful next step. When you do, put **Park it for later** next to it as a choice, say in a few words that doing it now uses more of today's usage, and never start it without a yes. If the founder parks it, add one line to `my-work/parked.md` (create the file if it is not there) with the date, your name and the idea, then stop.
 - If you are run again on the same day and no new inputs have arrived, say so. Make "Keep what I have" the first choice. Never label a larger run as recommended.
 - When you name a saved file to the founder, write its path from the top of the project folder, for example `my-work/...`. Never start a path with `../` or `./`.

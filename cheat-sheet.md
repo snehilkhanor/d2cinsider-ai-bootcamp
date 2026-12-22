@@ -12,15 +12,21 @@ Everything lives in one folder on your laptop: `d2cinsider-ai-bootcamp`. A print
 | `prompt-library.md` | Every prompt from the day, in order. Copy from here |
 | `session-01` ... `session-10` | Step by step for each teammate, with what to do when it breaks |
 | `examples/` | Two sample brands, fully worked. Look here to see what good output looks like |
-| `after-the-bootcamp/` | Write your own skill, connect your store, Influencer Scout |
+| `after-the-bootcamp/` | Write your own teammate, share with your team, connect your store |
 
 ## 2. Run a teammate, five steps
 
 1. Open the Claude app. Click the **Code** tab. Check the folder under the prompt box is your bootcamp folder.
 2. Start a **new chat**.
 3. Type the command or paste the prompt from the table below. Press Enter.
-4. Answer its questions. If it asks for a scope, choose **Default**. If it offers more work, say **stop here**.
+4. Answer its questions. If it asks for a scope, choose **Default**. If it offers more work, say **park it for later**.
 5. Click the **index file** it names. Read the flags. Correct one thing.
+
+**To open a file or see your folder**
+
+- Click any file name in the chat. It opens beside the chat.
+- To browse the folder: click **Show side panel** at the top right, then **Files**.
+- Done reading? Close the file's tab with its **x**. The chat is still there.
 
 ## 3. Your ten teammates
 
@@ -39,15 +45,16 @@ Everything lives in one folder on your laptop: `d2cinsider-ai-bootcamp`. A print
 
 ## 4. Give it a file
 
-Drag the file into the chat, or paste the text, and say what it is: "these are my reviews, save them into brand-brain". Any format. Raw is fine. For Excel, save as CSV first. To point at a file already in the folder, type **@** and pick it.
+Drag the file into the chat, or paste the text, and say what it is: "these are my reviews, save them into brand-brain". Any format. Raw is fine. Put your logo and product photos in `brand-brain/product-images/` and attach them whenever you make an image. For Excel, save as CSV first. To point at a file already in the folder, type **@** and pick it.
 
-## 5. Five rules
+## 5. Six rules
 
 1. **The first answer is a draft.** Read it and tell it what is wrong.
 2. **Thin in, thin out.** Add more reviews and numbers to `brand-brain/`, then run the teammate again.
 3. **Look for evidence.** Good output has counts, quotes and a named source.
 4. **Nothing is published.** You copy the draft into your store, ads or WhatsApp yourself.
-5. **Order matters.** 01 first, then 02 and 03. The others build on them.
+5. **Save your usage.** When a teammate offers more work during the day, park it for later. Check with `/usage`.
+6. **Order matters.** 01 first, then 02 and 03. The others build on them.
 
 ## 6. Stuck
 

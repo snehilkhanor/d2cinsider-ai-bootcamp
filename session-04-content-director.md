@@ -8,7 +8,7 @@
 
 ---
 
-> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work or a bigger run, click **Skip** or reply **stop here**. Some questions come with buttons: pick the first option unless you have a reason not to.
+> **During the live day.** Start a new chat for this session. If a teammate asks you to pick a scope, choose **Default**. If it offers more work, reply **park it for later**. That saves your usage for the rest of the day, and the idea is kept in `my-work/parked.md` for you to pick up at home. Type `/usage` before you start to see how much of your plan is left. Some questions come with buttons: pick the first option unless you have a reason not to.
 
 ---
 
@@ -118,6 +118,15 @@ Pick the piece the index says goes first. Read it once. Change one word so it is
 
 **It stopped and said a report is missing.**
 Correct behaviour. Go back and run `/market-analyst` or `/voice-of-customer` first. It will not invent topics.
+
+**It gave me captions but no visual.**
+The Instagram and reel pieces carry a Visual block with an image prompt. For the rest of the calendar, wait until you are happy with it, then paste:
+
+```
+For every post in my calendar that needs a picture, add a one-line description of the visual and an image prompt I can paste into ChatGPT, Grok or Gemini. End each prompt with an Attach line naming my logo and the matching product photo from brand-brain/product-images/.
+```
+
+In the image tool, attach the files on the Attach line first, then paste the prompt. That is what makes the picture show your real product.
 
 **Every piece sounds slightly generic.**
 The problem is upstream in `CLAUDE.md`, not here. Check Section 7 carries real example phrases rather than adjectives, and that `brand-brain/voice-dna/` has real samples. Fix that, then re-run.

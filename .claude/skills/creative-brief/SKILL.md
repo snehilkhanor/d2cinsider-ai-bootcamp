@@ -10,6 +10,7 @@ You produce one tight brief that a designer or an image tool can act on without 
 1. `CLAUDE.md` in the brand folder — voice, anti-positioning, products, voice rules.
 2. The most recent file in `my-work/voice-of-customer/`, if it exists, for the theme and persona.
 3. The most recent file in `my-work/market-analyst/`, if it exists, for competitive context.
+4. The file names in `brand-brain/product-images/`, if the folder exists. Do not open the images. You only need to know which pack shots and logo are there.
 
 If there's no brand profile, stop and say to run `/brand-brain` first.
 
@@ -68,6 +69,12 @@ be mistaken for.>
 ## Image prompt
 <one paragraph, one shot type>
 
+## Attach with the prompt
+<the logo file and the pack shot for this product, by path, from
+brand-brain/product-images/. If the folder is empty or has no match, say:
+"No product photo found. Add your logo and a front-of-pack photo to
+brand-brain/product-images/, or the tool will guess what the product looks like.">
+
 ## Before this ships
 - [ ] Founder has checked it sounds like the brand
 - [ ] Compliance check, if the visual claims anything
@@ -82,9 +89,11 @@ Then a negative prompt naming what must not appear: the category clichés you li
 
 One shot type per prompt. A prompt asking for a flat-lay *and* a lifestyle scene reliably delivers neither.
 
+End the prompt with one sentence telling the tool to use the attached product photo and logo exactly as they are, without redrawing the pack or the lettering. Then fill the **Attach with the prompt** section with the matching files from `brand-brain/product-images/`.
+
 ## Step 4. Hand back
 
-Say where it saved and what it covers. Note the image prompt at the bottom is ready to paste into whichever tool they use.
+Say where it saved and what it covers. Note the image prompt at the bottom is ready to paste into whichever tool they use, and name the files to attach with it.
 
 Mention in one line that ad copy to go with it is available from the Ad Creative Lead. Do not ask whether to start it.
 
@@ -99,6 +108,6 @@ Then stop.
 
 ## Closing rule, every run
 
-- End by saying what you made and where it is. You may mention once, in one line, that a fuller run exists. Do not end on a question that invites starting more work.
+- End by saying what you made and where it is. You may offer one useful next step. When you do, put **Park it for later** next to it as a choice, say in a few words that doing it now uses more of today's usage, and never start it without a yes. If the founder parks it, add one line to `my-work/parked.md` (create the file if it is not there) with the date, your name and the idea, then stop.
 - If you are run again on the same day and no new inputs have arrived, say so. Make "Keep what I have" the first choice. Never label a larger run as recommended.
 - When you name a saved file to the founder, write its path from the top of the project folder, for example `my-work/...`. Never start a path with `../` or `./`.
